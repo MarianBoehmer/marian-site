@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Marian Böhmer — Webdesign für Handwerker & Bauunternehmen in Bayern</title>
+  <meta name="description" content="Hochwertige Websites für Handwerksbetriebe und Bauunternehmen in Bayern. Conversion-optimiert, lokal auffindbar, kein Vorlagen-Look. Webdesign aus München." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://example.com/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:title" content="Marian Böhmer — Webdesign für Handwerker & Bauunternehmen in Bayern" />
+  <meta property="og:description" content="Websites für Handwerker, die Anfragen bringen — nicht nur gut aussehen. Conversion- und SEO-fokussiertes Webdesign aus München." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Marian Böhmer — Webdesign",
+    "description": "Webdesign für Handwerksbetriebe und Bauunternehmen in Bayern. Spezialisiert auf Conversion und lokales SEO.",
+    "areaServed": {
+      "@type": "State",
+      "name": "Bayern"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "München",
+      "addressRegion": "Bayern",
+      "addressCountry": "DE"
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Marian Böhmer"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#kontakt">Zum Kontaktformular springen</a>
+
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a href="#top" class="wordmark" aria-label="Marian Böhmer — Startseite">
+        <span class="wordmark-mb">MB</span>
+        <span class="wordmark-dot"></span>
+        <span class="wordmark-name">Marian Böhmer</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Hauptnavigation">
+        <a href="#prinzipien">Prinzipien</a>
+        <a href="#referenzen">Referenzen</a>
+        <a href="#ueber-mich">Über mich</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+4917634270164" class="header-phone" data-phone>
+          <span class="header-phone-label">Direkt</span>
+          <span class="header-phone-number">+49&nbsp;176&nbsp;3427&nbsp;0164</span>
+        </a>
+        <a href="#kontakt" class="btn btn--primary btn--sm">Projekt besprechen</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ======================================================
+         HERO — editorial split, asymmetric
+    ======================================================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid">
+
+        <div class="hero-text">
+          <p class="eyebrow">Webdesign · München · Bayern</p>
+
+          <h1 id="hero-title" class="hero-title">
+            Websites für Handwerker, die <span class="hl">Anfragen bringen</span> — nicht nur gut aussehen.
+          </h1>
+
+          <p class="hero-sub">
+            Hochwertiges Webdesign mit Fokus auf lokale Sichtbarkeit und Conversion. Für Handwerksbetriebe und Bauunternehmen in Bayern.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#kontakt" class="btn btn--primary">
+              <span>Projekt besprechen</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="btn-arrow"><path d="M4 12h16m0 0l-6-6m6 6l-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+            </a>
+            <a href="#prinzipien" class="link-arrow">
+              <span>Wie ich arbeite</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m0 0l-6-6m6 6l6-6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-visual" aria-label="Aktueller Status">
+          <figure class="hero-photo">
+            <img
+              src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&q=85&auto=format&fit=crop"
+              alt="Detail handwerklicher Arbeit — symbolisches Bild für Handwerksqualität"
+              loading="eager"
+              fetchpriority="high"
+              width="900" height="1200"
+            />
+            <figcaption class="hero-photo-cap">Werkstatt · Symbolbild</figcaption>
+          </figure>
+
+          <div class="hero-card">
+            <div class="hero-card-row">
+              <span class="hero-card-key">Verfügbarkeit</span>
+              <span class="hero-card-val">
+                <span class="dot dot--live" aria-hidden="true"></span>
+                2 Slots in Q3/2026
+              </span>
+            </div>
+            <div class="hero-card-row">
+              <span class="hero-card-key">Antwortzeit</span>
+              <span class="hero-card-val">meist &lt; 4 Stunden</span>
+            </div>
+            <div class="hero-card-row">
+              <span class="hero-card-key">Standort</span>
+              <span class="hero-card-val">München · ganz Bayern</span>
+            </div>
+            <div class="hero-card-foot">
+              <span class="hero-card-foot-label">Heute, <span data-today></span></span>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="hero-marquee-track">
+          <span>Elektrik</span><span>·</span>
+          <span>Sanitär</span><span>·</span>
+          <span>Heizung</span><span>·</span>
+          <span>Schreinerei</span><span>·</span>
+          <span>Dachdecker</span><span>·</span>
+          <span>Maler</span><span>·</span>
+          <span>Fliesenleger</span><span>·</span>
+          <span>Bauunternehmen</span><span>·</span>
+          <span>Garten- und Landschaftsbau</span><span>·</span>
+          <span>Metallbau</span><span>·</span>
+          <span>Zimmerei</span><span>·</span>
+          <span>Trockenbau</span><span>·</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         PROBLEM — was bei den meisten Handwerker-Sites schiefgeht
+    ======================================================= -->
+    <section class="problem" id="problem" aria-labelledby="problem-title">
+      <div class="problem-grid">
+
+        <div class="problem-intro">
+          <p class="section-eyebrow">Diagnose</p>
+          <h2 id="problem-title" class="section-title">
+            Was bei den meisten Handwerker-Websites schiefgeht.
+          </h2>
+          <p class="section-lead">
+            Fast jeder Betrieb in Bayern hat eine Website. Aber kaum eine bringt Aufträge. Das hat fünf konkrete Gründe — und jeder davon ist behebbar.
+          </p>
+        </div>
+
+        <ol class="problem-list" role="list">
+          <li class="problem-item">
+            <span class="problem-num">01</span>
+            <div class="problem-body">
+              <h3>Sie sind unsichtbar bei Google.</h3>
+              <p>Wenn jemand <em>„Elektriker München-Pasing"</em> oder <em>„Schreinerei Augsburg"</em> sucht, taucht ein Konkurrent auf. Nicht Sie. Lokales SEO ist auf 90&nbsp;% der Handwerker-Sites schlicht nicht gemacht.</p>
+            </div>
+          </li>
+          <li class="problem-item">
+            <span class="problem-num">02</span>
+            <div class="problem-body">
+              <h3>Die Seite ist eine digitale Visitenkarte.</h3>
+              <p>Sie steht da. Sie informiert. Aber sie führt niemanden zum Telefon oder zum Formular. Es fehlt der rote Faden — also der bewusste Weg vom ersten Eindruck zur konkreten Anfrage.</p>
+            </div>
+          </li>
+          <li class="problem-item">
+            <span class="problem-num">03</span>
+            <div class="problem-body">
+              <h3>Mobil ist sie unbenutzbar.</h3>
+              <p>Über 70&nbsp;% Ihrer Besucher kommen vom Smartphone. Wenn dort die Telefonnummer nicht tappbar ist, das Bild den Text überdeckt oder das Menü nicht aufgeht, ist die Anfrage weg, bevor sie entstand.</p>
+            </div>
+          </li>
+          <li class="problem-item">
+            <span class="problem-num">04</span>
+            <div class="problem-body">
+              <h3>Sie sieht aus wie 50 andere.</h3>
+              <p>Vorlage von Wix, Jimdo, oder neuerdings ein KI-Generator. Gleiche Hero-Struktur, gleiche Stockfotos vom lachenden Elektriker, gleiches Icon-Set. Vertrauen entsteht über Eigenständigkeit — nicht über das Template, das alle nehmen.</p>
+            </div>
+          </li>
+          <li class="problem-item">
+            <span class="problem-num">05</span>
+            <div class="problem-body">
+              <h3>Es kommen keine Anfragen rein.</h3>
+              <p>Weil das Kontaktformular am Ende einer Wüstenstrecke versteckt ist. Nicht da, wo Menschen entscheiden. Conversion ist ein Handwerk — kein Glücksspiel.</p>
+            </div>
+          </li>
+        </ol>
+
+      </div>
+    </section>
+
+    <!-- ======================================================
+         LÖSUNG — was eine Website können muss
+    ======================================================= -->
+    <section class="solution" aria-labelledby="solution-title">
+      <div class="solution-inner">
+        <div class="solution-head">
+          <p class="section-eyebrow solution-eyebrow">Lösung</p>
+          <h2 id="solution-title" class="section-title">
+            Was eine Website können muss, damit das Telefon klingelt.
+          </h2>
+        </div>
+
+        <div class="solution-list">
+          <article class="solution-item">
+            <h3><span class="solution-marker">→</span> Lokale Sichtbarkeit als Fundament</h3>
+            <p>Wer Sie sucht, findet Sie. Saubere Schema-Auszeichnung, Google-Business-Optimierung, eigene Landingpages für jede Stadt oder jeden Stadtteil, in dem Sie arbeiten. Keine generische Service-Seite, sondern lokal verankerte Inhalte mit echten Suchbegriffen.</p>
+          </article>
+
+          <article class="solution-item">
+            <h3><span class="solution-marker">→</span> Conversion-Pfade, die führen</h3>
+            <p>Jede Section hat ein klares Ziel: Vertrauen aufbauen, Skepsis auflösen, zum nächsten Schritt führen. Telefonnummer und Kontakt sind nie weiter als ein Scroll entfernt. Der Weg vom ersten Eindruck zur Anfrage ist bewusst gestaltet, nicht zufällig.</p>
+          </article>
+
+          <article class="solution-item">
+            <h3><span class="solution-marker">→</span> Mobile zuerst — wirklich</h3>
+            <p>Die Seite wird auf dem Smartphone entworfen, nicht auf den Desktop runtergerechnet. Tippbare Buttons, lesbare Schrift ohne Zoom, schnelles Laden auch in schlechtem Netz. Weil dort Ihre Kundschaft entscheidet.</p>
+          </article>
+
+          <article class="solution-item">
+            <h3><span class="solution-marker">→</span> Eigenständige Optik, keine Vorlage</h3>
+            <p>Eigene Bilder von Ihrem Betrieb, Ihrer Mannschaft, Ihren Projekten. Eine Bildsprache, die zum Handwerk passt — nicht zu einer Tech-Startup-Vorlage. Sieht aus wie Ihr Betrieb, nicht wie der nächste Klon.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         VISUAL BREAK — atmosphärischer Strip
+    ======================================================= -->
+    <section class="visual-strip" aria-hidden="true">
+      <div class="visual-strip-grid">
+        <figure class="vs-cell vs-cell--lg">
+          <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?w=900&q=80&auto=format&fit=crop" alt="" loading="lazy" width="900" height="600" />
+          <figcaption>Bauunternehmen</figcaption>
+        </figure>
+        <figure class="vs-cell">
+          <img src="https://images.unsplash.com/photo-1542621334-a254cf47733d?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy" width="600" height="600" />
+          <figcaption>Werkstatt</figcaption>
+        </figure>
+        <figure class="vs-cell vs-cell--tall">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy" width="600" height="800" />
+          <figcaption>München</figcaption>
+        </figure>
+        <figure class="vs-cell">
+          <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy" width="600" height="600" />
+          <figcaption>Detail</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         PRINZIPIEN — wie ich arbeite
+    ======================================================= -->
+    <section class="prinzipien" id="prinzipien" aria-labelledby="prinzipien-title">
+      <div class="prinzipien-head">
+        <p class="section-eyebrow">Arbeitsweise</p>
+        <h2 id="prinzipien-title" class="section-title">
+          Vier Prinzipien, die jedem meiner Projekte zugrunde liegen.
+        </h2>
+      </div>
+
+      <ol class="prinzipien-list" role="list">
+
+        <li class="prinzipien-item">
+          <span class="prinzipien-num"><span class="prinzipien-num-text">01</span><span class="prinzipien-line" aria-hidden="true"></span></span>
+          <div class="prinzipien-body">
+            <h3>Conversion vor Ästhetik.</h3>
+            <p>
+              Schöne Websites gibt es überall. Sie wollen aber Anfragen, nicht Komplimente. Jede Designentscheidung wird daran gemessen, ob sie zum Telefonat führt — oder davon ablenkt. Das schließt schöne Animationen, große Hero-Bilder und „cleane Optik" nicht aus. Aber sie sind Mittel, nicht Zweck.
+            </p>
+          </div>
+        </li>
+
+        <li class="prinzipien-item">
+          <span class="prinzipien-num"><span class="prinzipien-num-text">02</span><span class="prinzipien-line" aria-hidden="true"></span></span>
+          <div class="prinzipien-body">
+            <h3>Inhalt vor Animation.</h3>
+            <p>
+              Die Texte auf Ihrer Seite müssen für echte Suchanfragen Ihrer Kundschaft geschrieben sein, nicht nur „klingen". Das macht den Unterschied bei Google. Ich recherchiere, welche Begriffe Ihre Zielgruppe wirklich tippt — und schreibe Inhalte, die diese Suchen beantworten, ohne ins Marketing-Geschwätz zu rutschen.
+            </p>
+          </div>
+        </li>
+
+        <li class="prinzipien-item">
+          <span class="prinzipien-num"><span class="prinzipien-num-text">03</span><span class="prinzipien-line" aria-hidden="true"></span></span>
+          <div class="prinzipien-body">
+            <h3>Lokal verankert.</h3>
+            <p>
+              Ich arbeite ausschließlich mit Handwerksbetrieben und Bauunternehmen in Bayern. Das heißt: Ich kenne die Suchgewohnheiten Ihrer Kundschaft, weiß, welche Begriffe in München, Augsburg oder Rosenheim gegoogelt werden, und welche Trust-Signale in Bayern ziehen. Spezialisierung schlägt Generalisierung — gerade lokal.
+            </p>
+          </div>
+        </li>
+
+        <li class="prinzipien-item">
+          <span class="prinzipien-num"><span class="prinzipien-num-text">04</span><span class="prinzipien-line" aria-hidden="true"></span></span>
+          <div class="prinzipien-body">
+            <h3>Direkter Draht.</h3>
+            <p>
+              Sie sprechen mit mir. Nicht mit einem Account-Manager, der mit dem Designer telefoniert, der mit dem Entwickler chattet. Eine Person, ein Projekt, ein Verständnis. Das ist nicht nur angenehmer — es führt zu Ergebnissen, die genau zu Ihrem Betrieb passen, nicht zur internen Agenturlogik.
+            </p>
+          </div>
+        </li>
+
+      </ol>
+    </section>
+
+    <!-- ======================================================
+         REFERENZEN — featured + placeholder slots
+    ======================================================= -->
+    <section class="referenzen" id="referenzen" aria-labelledby="referenzen-title">
+      <div class="referenzen-head">
+        <p class="section-eyebrow">Aktuell verwirklicht</p>
+        <h2 id="referenzen-title" class="section-title">
+          Referenzen aus Bayern.
+        </h2>
+        <p class="section-lead">
+          Meine Spezialisierung ist jung — die Liste der live geschalteten Projekte ist deshalb noch überschaubar. Hier das jüngste Projekt im Detail, plus die Betriebe, mit denen ich aktuell im Gespräch bin.
+        </p>
+      </div>
+
+      <article class="featured-case" aria-labelledby="case-fischer-title">
+        <div class="featured-case-meta">
+          <p class="featured-case-tag">Featured · Elektrohandwerk</p>
+          <h3 id="case-fischer-title">Elektro Fischer · München-West</h3>
+          <p class="featured-case-desc">
+            Komplettrelaunch der Website eines inhabergeführten Elektromeisterbetriebs aus München. Ziel: messbar mehr lokale Anfragen über Google, klarer Conversion-Pfad zum Kontaktformular, eigenständige Optik — ohne Stockfoto-Look.
+          </p>
+
+          <dl class="featured-case-facts">
+            <div><dt>Branche</dt><dd>Elektroinstallation</dd></div>
+            <div><dt>Ort</dt><dd>München-West</dd></div>
+            <div><dt>Umfang</dt><dd>Strategie, Design, Code, lokales SEO</dd></div>
+            <div><dt>Zeitraum</dt><dd>4 Wochen</dd></div>
+            <div><dt>Status</dt><dd>Live · erste Auswertung in 6 Monaten</dd></div>
+          </dl>
+        </div>
+
+        <div class="featured-case-mock" aria-hidden="true">
+          <div class="browser-frame">
+            <div class="browser-bar">
+              <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+              <span class="browser-url">elektro-fischer.de</span>
+            </div>
+            <div class="browser-body">
+              <div class="mock-nav">
+                <span class="mock-logo">EF</span>
+                <span class="mock-nav-links"><span></span><span></span><span></span><span></span></span>
+                <span class="mock-cta"></span>
+              </div>
+              <div class="mock-hero">
+                <div class="mock-hero-text">
+                  <span class="mock-line mock-line--xl"></span>
+                  <span class="mock-line mock-line--xl mock-line--accent"></span>
+                  <span class="mock-line mock-line--md"></span>
+                  <span class="mock-line mock-line--sm"></span>
+                  <span class="mock-button"></span>
+                </div>
+                <div class="mock-hero-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=600&q=80&auto=format&fit=crop"
+                    alt=""
+                    loading="lazy"
+                    width="600" height="400"
+                  />
+                </div>
+              </div>
+              <div class="mock-grid">
+                <div class="mock-card"><span class="mock-line mock-line--sm"></span><span class="mock-line mock-line--xs"></span></div>
+                <div class="mock-card"><span class="mock-line mock-line--sm"></span><span class="mock-line mock-line--xs"></span></div>
+                <div class="mock-card"><span class="mock-line mock-line--sm"></span><span class="mock-line mock-line--xs"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <div class="referenzen-pipeline">
+        <p class="referenzen-pipeline-label">Im Gespräch — Q3 / Q4 2026</p>
+        <ul class="referenzen-pipeline-list" role="list">
+          <li>
+            <figure class="ref-pipe-img">
+              <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=500&q=80&auto=format&fit=crop" alt="" loading="lazy" width="500" height="300" onerror="this.style.display='none'" />
+            </figure>
+            <span class="ref-pipe-trade">Sanitär &amp; Heizung</span>
+            <span class="ref-pipe-loc">Augsburg</span>
+            <span class="ref-pipe-status">Briefing</span>
+          </li>
+          <li>
+            <figure class="ref-pipe-img">
+              <img src="https://images.unsplash.com/photo-1567521464027-f127ff144326?w=400&q=80&auto=format&fit=crop" alt="" loading="lazy" width="400" height="300" />
+            </figure>
+            <span class="ref-pipe-trade">Schreinerei</span>
+            <span class="ref-pipe-loc">Rosenheim</span>
+            <span class="ref-pipe-status">Angebot</span>
+          </li>
+          <li>
+            <figure class="ref-pipe-img">
+              <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=400&q=80&auto=format&fit=crop" alt="" loading="lazy" width="400" height="300" />
+            </figure>
+            <span class="ref-pipe-trade">Bauunternehmen</span>
+            <span class="ref-pipe-loc">Ingolstadt</span>
+            <span class="ref-pipe-status">Erstgespräch</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         ÜBER MICH — asymmetric photo + narrative
+    ======================================================= -->
+    <section class="ueber-mich" id="ueber-mich" aria-labelledby="ueber-title">
+      <div class="ueber-grid">
+
+        <div class="ueber-photo">
+          <div class="ueber-photo-frame ueber-photo-frame--real">
+            <img
+              class="ueber-photo-bg"
+              src="https://inception-media.de/wp-content/uploads/2026/03/Marian-Boehmer-e1774348263149.webp"
+              alt="Porträt Marian Böhmer"
+              loading="lazy"
+              width="800" height="1000"
+              onerror="this.style.display='none'"
+            />
+          </div>
+          <p class="ueber-photo-credit">— Marian Böhmer · München</p>
+        </div>
+
+        <div class="ueber-text">
+          <p class="section-eyebrow">Über mich</p>
+          <h2 id="ueber-title" class="section-title">
+            Marian Böhmer.<br/>
+            Webdesign aus München, mit Fokus auf Handwerk.
+          </h2>
+
+          <div class="ueber-prose">
+            <p>
+              Ich bin schon eine Weile im Webdesign unterwegs und habe in dieser Zeit eine Frage immer wieder gestellt: <em>In welcher Branche bringt eine gute Website wirklich messbar mehr Aufträge?</em>
+            </p>
+            <p>
+              Für viele Geschäftsfelder ist sie nice-to-have. Für Handwerk und Bau ist sie ein Hebel. Wer als Elektriker, Sanitärbetrieb oder Schreinerei in München, Augsburg oder Rosenheim auf Seite 1 bei Google steht, dem klingelt das Telefon. Wer es nicht tut, bleibt unsichtbar — egal, wie gut die Arbeit auf der Baustelle ist.
+            </p>
+            <p>
+              Diese direkte Verbindung zwischen Website und Auftragslage ist der Grund, warum ich mich auf Handwerk und Bau spezialisiert habe. Hier macht das, was ich tue, einen sichtbaren Unterschied.
+            </p>
+          </div>
+
+          <div class="ueber-sign">
+            <svg viewBox="0 0 220 60" class="signature" aria-hidden="true">
+              <path d="M5 42 C 18 18, 28 50, 38 30 S 58 18, 64 36 C 70 50, 80 22, 92 36 C 100 46, 112 24, 124 38 C 134 50, 148 26, 160 38 C 170 48, 184 28, 198 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <p class="ueber-sign-name">Marian Böhmer</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         KONTAKT — formular + direkte daten
+    ======================================================= -->
+    <section class="kontakt" id="kontakt" aria-labelledby="kontakt-title">
+      <div class="kontakt-grid">
+
+        <div class="kontakt-text">
+          <p class="section-eyebrow">Kontakt</p>
+          <h2 id="kontakt-title" class="section-title">
+            Lassen Sie uns über Ihr Projekt sprechen.
+          </h2>
+          <p class="section-lead">
+            Erstgespräch ist kostenlos und unverbindlich. Wir klären, ob ich der richtige Webdesigner für Ihren Betrieb bin — und wenn ja, wie der nächste Schritt aussieht.
+          </p>
+
+          <div class="kontakt-direct">
+            <div class="kontakt-direct-row">
+              <span class="kontakt-direct-key">Telefon</span>
+              <a class="kontakt-direct-val" href="tel:+4917634270164">+49&nbsp;176&nbsp;3427&nbsp;0164</a>
+            </div>
+            <div class="kontakt-direct-row">
+              <span class="kontakt-direct-key">E-Mail</span>
+              <a class="kontakt-direct-val" href="mailto:hallo@example.com">hallo@example.com</a>
+            </div>
+            <div class="kontakt-direct-row">
+              <span class="kontakt-direct-key">WhatsApp</span>
+              <a class="kontakt-direct-val" href="https://wa.me/4900000000000">+49&nbsp;176&nbsp;3427&nbsp;0164</a>
+            </div>
+            <div class="kontakt-direct-row">
+              <span class="kontakt-direct-key">Antwortzeit</span>
+              <span class="kontakt-direct-val">Mo–Fr meist innerhalb 4 Stunden</span>
+            </div>
+            <div class="kontakt-direct-row">
+              <span class="kontakt-direct-key">Standort</span>
+              <span class="kontakt-direct-val">München · Termine in ganz Bayern</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="kontakt-form" aria-labelledby="form-title" novalidate>
+          <p id="form-title" class="kontakt-form-title">Anfrage senden</p>
+
+          <div class="form-row">
+            <label for="f-name">Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="f-name" name="name" required autocomplete="name" />
+          </div>
+
+          <div class="form-row form-row--split">
+            <div>
+              <label for="f-tel">Telefon <span aria-hidden="true">*</span></label>
+              <input type="tel" id="f-tel" name="telefon" required autocomplete="tel" inputmode="tel" />
+            </div>
+            <div>
+              <label for="f-mail">E-Mail</label>
+              <input type="email" id="f-mail" name="email" autocomplete="email" inputmode="email" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="f-trade">Welches Gewerk?</label>
+            <input type="text" id="f-trade" name="gewerk" placeholder="z. B. Elektriker, Schreinerei, Bauunternehmen" />
+          </div>
+
+          <div class="form-row">
+            <label for="f-msg">Worum geht's? <span aria-hidden="true">*</span></label>
+            <textarea id="f-msg" name="nachricht" rows="5" required placeholder="Kurz Ihr Anliegen — neue Website, Relaunch, mehr Anfragen, lokales SEO …"></textarea>
+          </div>
+
+          <div class="form-consent">
+            <input type="checkbox" id="f-consent" name="consent" required />
+            <label for="f-consent">
+              Ich bin damit einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verwendet werden. Details in der <a href="datenschutz.html">Datenschutzerklärung</a>.
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--lg">
+            <span>Anfrage senden</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="btn-arrow"><path d="M4 12h16m0 0l-6-6m6 6l-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+          </button>
+
+          <p class="form-hint">Antwort meist innerhalb von 4 Stunden, Mo–Fr. Kein Newsletter, kein Verteiler.</p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-brand">
+        <span class="footer-mb">MB</span>
+        <span class="footer-copy">© 2026 Marian Böhmer · Webdesign aus München</span>
+      </div>
+      <nav class="footer-nav" aria-label="Rechtliches">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
